@@ -4,7 +4,10 @@
 
 [Key Features](#key-features) • [PCB](#pcb) • [Credits](#credits) • [License](#license)
 
-![Forge Banner](assets/banner.png)
+![Forge Banner](assets/banner1.png)
+
+![Forge Banner](assets/banner2.png)
+
 
 ## Key Features
 
