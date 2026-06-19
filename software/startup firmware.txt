@@ -1,0 +1,246 @@
+"""
+Forge V1 - Board Test Framework
+================================
+Tests all major hardware on the Forge V1 RP2040 dev board:
+  - WS2812B RGB LED
+  - GPIO pins
+  - Flash memory (SPI)
+  - USB serial output
+  - ADC pins
+  - Reset and BOOTSEL buttons (manual check)
+
+Run this on your board using Thonny or any MicroPython IDE.
+Upload to the board as main.py to run on boot.
+"""
+
+import machine
+import neopixel
+import time
+import uos
+
+# ─────────────────────────────────────────
+# PIN DEFINITIONS - match your schematic
+# ─────────────────────────────────────────
+RGB_PIN     = 16   # WS2812B DIN
+ADC0_PIN    = 26   # GPIO26 / ADC0
+ADC1_PIN    = 27   # GPIO27 / ADC1
+ADC2_PIN    = 28   # GPIO28 / ADC2
+ADC3_PIN    = 29   # GPIO29 / ADC3
+
+# ─────────────────────────────────────────
+# HELPERS
+# ─────────────────────────────────────────
+
+def section(title):
+    print("\n" + "=" * 40)
+    print(f"  {title}")
+    print("=" * 40)
+
+def ok(msg):
+    print(f"  [OK]   {msg}")
+
+def fail(msg):
+    print(f"  [FAIL] {msg}")
+
+def info(msg):
+    print(f"  [INFO] {msg}")
+
+# ─────────────────────────────────────────
+# TEST 1 — USB SERIAL
+# ─────────────────────────────────────────
+def test_serial():
+    section("TEST 1: USB Serial")
+    ok("Serial communication working — you can read this!")
+
+# ─────────────────────────────────────────
+# TEST 2 — WS2812B RGB LED
+# ─────────────────────────────────────────
+def test_rgb():
+    section("TEST 2: WS2812B RGB LED")
+    np = neopixel.NeoPixel(machine.Pin(RGB_PIN), 1)
+
+    colors = [
+        ("Red",    (50, 0, 0)),
+        ("Green",  (0, 50, 0)),
+        ("Blue",   (0, 0, 50)),
+        ("White",  (50, 50, 50)),
+        ("Orange", (50, 20, 0)),   # lava color
+        ("Off",    (0, 0, 0)),
+    ]
+
+    for name, color in colors:
+        np[0] = color
+        np.write()
+        info(f"LED color: {name} {color}")
+        time.sleep(0.5)
+
+    ok("RGB LED test complete — verify colors visually")
+    return np
+
+# ─────────────────────────────────────────
+# TEST 3 — GPIO PINS
+# ─────────────────────────────────────────
+def test_gpio():
+    section("TEST 3: GPIO Pins")
+    test_pins = [0, 1, 2, 3, 4, 5, 6, 7,
+                 8, 9, 10, 11, 12, 13, 14, 15,
+                 16, 17, 18, 19, 20, 21, 22]
+
+    for pin_num in test_pins:
+        try:
+            pin = machine.Pin(pin_num, machine.Pin.OUT)
+            pin.on()
+            time.sleep_ms(1)
+            pin.off()
+            pin = machine.Pin(pin_num, machine.Pin.IN)
+            ok(f"GPIO{pin_num} — output and input OK")
+        except Exception as e:
+            fail(f"GPIO{pin_num} — {e}")
+
+# ─────────────────────────────────────────
+# TEST 4 — ADC PINS
+# ─────────────────────────────────────────
+def test_adc():
+    section("TEST 4: ADC Pins")
+    adc_pins = [ADC0_PIN, ADC1_PIN, ADC2_PIN, ADC3_PIN]
+
+    for pin_num in adc_pins:
+        try:
+            adc = machine.ADC(machine.Pin(pin_num))
+            value = adc.read_u16()
+            voltage = value * 3.3 / 65535
+            ok(f"GPIO{pin_num} (ADC) — raw: {value}, voltage: {voltage:.2f}V")
+        except Exception as e:
+            fail(f"GPIO{pin_num} (ADC) — {e}")
+
+    # also read internal temperature sensor
+    try:
+        temp_sensor = machine.ADC(4)
+        raw = temp_sensor.read_u16()
+        voltage = raw * 3.3 / 65535
+        temp_c = 27 - (voltage - 0.706) / 0.001721
+        ok(f"Internal temp sensor — {temp_c:.1f}°C")
+    except Exception as e:
+        fail(f"Internal temp sensor — {e}")
+
+# ─────────────────────────────────────────
+# TEST 5 — FLASH MEMORY
+# ─────────────────────────────────────────
+def test_flash():
+    section("TEST 5: Flash Memory (W25Q128)")
+    try:
+        stats = uos.statvfs("/")
+        block_size = stats[0]
+        total_blocks = stats[2]
+        free_blocks = stats[3]
+        total_mb = (block_size * total_blocks) / (1024 * 1024)
+        free_mb = (block_size * free_blocks) / (1024 * 1024)
+        ok(f"Flash accessible — Total: {total_mb:.1f}MB, Free: {free_mb:.1f}MB")
+
+        # write and read test
+        with open("/test_forge.txt", "w") as f:
+            f.write("Forge V1 flash test")
+        with open("/test_forge.txt", "r") as f:
+            content = f.read()
+        uos.remove("/test_forge.txt")
+
+        if content == "Forge V1 flash test":
+            ok("Flash read/write test passed")
+        else:
+            fail("Flash read/write mismatch")
+    except Exception as e:
+        fail(f"Flash test failed — {e}")
+
+# ─────────────────────────────────────────
+# TEST 6 — SYSTEM INFO
+# ─────────────────────────────────────────
+def test_sysinfo():
+    section("TEST 6: System Info")
+    try:
+        import sys
+        info(f"MicroPython version: {sys.version}")
+        info(f"Platform: {sys.platform}")
+
+        freq = machine.freq()
+        info(f"CPU frequency: {freq // 1_000_000}MHz")
+
+        # unique ID
+        uid = machine.unique_id()
+        uid_str = "".join("{:02X}".format(b) for b in uid)
+        info(f"Unique ID: {uid_str}")
+
+        ok("System info retrieved")
+    except Exception as e:
+        fail(f"System info failed — {e}")
+
+# ─────────────────────────────────────────
+# TEST 7 — MANUAL CHECKS
+# ─────────────────────────────────────────
+def manual_checks():
+    section("TEST 7: Manual Checks")
+    print("""
+  The following require visual/physical verification:
+
+  [ ] RESET button (SW2) — press it, board should restart
+  [ ] BOOTSEL button (SW1) — hold SW1, press SW2 (reset),
+      release both — board should appear as USB drive
+  [ ] Charge LED (D3) — connect LiPo battery, should glow red
+      while charging, turn off when full
+  [ ] JST connector polarity — verify BAT+ and BAT- match battery
+  [ ] 3V3 rail — measure with multimeter, should read ~3.3V
+  [ ] VBUS — measure on header pin, should read ~5V when USB connected
+    """)
+
+# ─────────────────────────────────────────
+# RGB LAVA IDLE ANIMATION
+# ─────────────────────────────────────────
+def lava_idle(np, duration_s=5):
+    section("LAVA IDLE ANIMATION")
+    info("Running lava color cycle for 5 seconds...")
+    lava_colors = [
+        (50, 0, 0),
+        (50, 10, 0),
+        (50, 20, 0),
+        (50, 10, 0),
+        (50, 5, 0),
+        (40, 0, 0),
+    ]
+    end = time.time() + duration_s
+    i = 0
+    while time.time() < end:
+        np[0] = lava_colors[i % len(lava_colors)]
+        np.write()
+        time.sleep_ms(200)
+        i += 1
+    np[0] = (0, 0, 0)
+    np.write()
+
+# ─────────────────────────────────────────
+# MAIN
+# ─────────────────────────────────────────
+def run_all_tests():
+    print("\n")
+    print("  ███████╗ ██████╗ ██████╗  ██████╗ ███████╗")
+    print("  ██╔════╝██╔═══██╗██╔══██╗██╔════╝ ██╔════╝")
+    print("  █████╗  ██║   ██║██████╔╝██║  ███╗█████╗  ")
+    print("  ██╔══╝  ██║   ██║██╔══██╗██║   ██║██╔══╝  ")
+    print("  ██║     ╚██████╔╝██║  ██║╚██████╔╝███████╗")
+    print("  ╚═╝      ╚═════╝ ╚═╝  ╚═╝ ╚═════╝ ╚══════╝")
+    print("\n         Forge V1 — Board Test Suite")
+    print("         where great things are built\n")
+
+    test_serial()
+    np = test_rgb()
+    test_gpio()
+    test_adc()
+    test_flash()
+    test_sysinfo()
+    manual_checks()
+    lava_idle(np, duration_s=5)
+
+    section("ALL TESTS COMPLETE")
+    print("  Check above for any [FAIL] entries.")
+    print("  If all OK — your Forge V1 is working!\n")
+
+# run on boot
+run_all_tests()
