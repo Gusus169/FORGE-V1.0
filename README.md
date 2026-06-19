@@ -1,12 +1,12 @@
-# Forge V1
+# Forge V1.0
 
 ### A Raspberry Pi Pico-sized RP2040 development board with battery support and an RGB indicator
 
 [Key Features](#key-features) • [PCB](#pcb) • [Credits](#credits) • [License](#license)
 
-![Forge Banner](assets/banner1.png)
+![Forge Banner](assets/banner1.png.png)
 
-![Forge Banner](assets/banner2.png)
+![Forge Banner](assets/banner2.png.png)
 
 
 ## Key Features
@@ -27,19 +27,47 @@ Designed in KiCad.
 
 ### Schematic
 
-![Schematic](assets/schematic.png)
+![Schematic](assets/schematic.png.png)
 
 ### PCB
 
-**Front:**
-![PCB Front](assets/pcb_front.png)
+**Front Routing:**
 
-**Back:**
-![PCB Back](assets/pcb_back.png)
+
+
+![PCB Front](assets/pcb_front.png.png)
+
+
+
+**Back Routing:**
+
+
+
+
+![PCB Back](assets/pcb_back.png.png)
+
+
+
+**Front Assembly:**
+
+
+
+![PCB Front](assets/assemblyfront)
+
+
+
+
+**Back Assembly:**
+
+
+
+![PCB Back](assets/assemblyback)
+
+
 
 ### JLCPCB Order
 
-![JLCPCB](assets/jlcpcb.png)
+![JLCPCB](assets/jlcpcb.png.png)
 
 ## Credits
 
