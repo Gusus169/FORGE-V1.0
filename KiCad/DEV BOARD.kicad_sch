@@ -2290,6 +2290,12 @@
 		(uuid "22d7fdd9-e640-4f74-9985-37592c773a4e")
 	)
 	(junction
+		(at 155.194 51.816)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "24ba4348-801d-4841-848f-77a7b3c31994")
+	)
+	(junction
 		(at 158.75 26.67)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -2422,7 +2428,7 @@
 		(uuid "ea3ba8b5-042d-40f7-a398-55eb00550539")
 	)
 	(no_connect
-		(at 167.64 60.96)
+		(at 162.814 61.976)
 		(uuid "4dad0b6a-58e3-4f4a-b55a-01ee672c3da8")
 	)
 	(wire
@@ -2547,7 +2553,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 60.96) (xy 152.4 60.96)
+			(xy 146.304 61.976) (xy 147.574 61.976)
 		)
 		(stroke
 			(width 0)
@@ -2584,6 +2590,16 @@
 			(type default)
 		)
 		(uuid "5d28c583-6877-4b3f-9bfb-b9387d6e1be2")
+	)
+	(wire
+		(pts
+			(xy 155.194 49.022) (xy 155.194 51.816)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "605d673b-1bf0-49ef-901d-4e3c6ce6d6aa")
 	)
 	(wire
 		(pts
@@ -2624,6 +2640,16 @@
 			(type default)
 		)
 		(uuid "7bdd191c-4aec-4ba6-8bce-6c845ea63056")
+	)
+	(wire
+		(pts
+			(xy 162.814 51.816) (xy 166.116 51.816)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f8fe069-5e77-43ae-b730-b0dee1136bed")
 	)
 	(wire
 		(pts
@@ -2677,7 +2703,7 @@
 	)
 	(wire
 		(pts
-			(xy 160.02 69.85) (xy 160.02 68.58)
+			(xy 155.194 70.866) (xy 155.194 69.596)
 		)
 		(stroke
 			(width 0)
@@ -2754,6 +2780,26 @@
 			(type default)
 		)
 		(uuid "ba1c5d9e-3f13-42ee-af01-4b70a783c9a2")
+	)
+	(wire
+		(pts
+			(xy 166.116 52.832) (xy 166.116 51.816)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bb8c83b1-e5ca-4710-960b-0c9140360161")
+	)
+	(wire
+		(pts
+			(xy 155.194 51.816) (xy 155.194 54.356)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "bef8fa35-1943-4747-9a0b-21d964db5ad2")
 	)
 	(wire
 		(pts
@@ -4155,7 +4201,7 @@
 	)
 	(global_label "RGB"
 		(shape input)
-		(at 143.51 60.96 180)
+		(at 138.684 61.976 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -4165,7 +4211,7 @@
 		)
 		(uuid "2c764be1-e87e-4ea7-8697-94ee18f1d12e")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 136.7148 60.96 0)
+			(at 131.8888 61.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6004,7 +6050,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "RESET"
 			(at 191.77 67.31 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6779,8 +6825,8 @@
 		)
 	)
 	(symbol
-		(lib_id "Device:R")
-		(at 147.32 60.96 90)
+		(lib_id "power:GND")
+		(at 155.194 70.866 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6788,10 +6834,10 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "7d98e985-7ac3-4836-a028-6ea07a808eb2")
-		(property "Reference" "R3"
-			(at 147.32 54.61 90)
+		(uuid "7a49a0f2-5e1f-4082-b32a-21ba85b5ffd7")
+		(property "Reference" "#PWR031"
+			(at 155.194 77.216 0)
+			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6800,8 +6846,8 @@
 				)
 			)
 		)
-		(property "Value" "330ohm"
-			(at 147.32 57.15 90)
+		(property "Value" "GND"
+			(at 152.654 71.12 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6810,8 +6856,8 @@
 				)
 			)
 		)
-		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
-			(at 147.32 62.738 90)
+		(property "Footprint" ""
+			(at 155.194 70.866 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6822,7 +6868,84 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 147.32 60.96 0)
+			(at 155.194 70.866 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 155.194 70.866 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a642b67e-8fde-45b8-942b-ed78b3879461")
+		)
+		(instances
+			(project "DEV BOARD"
+				(path "/121f5802-2cd3-4573-85d5-727b83526845"
+					(reference "#PWR031")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:R")
+		(at 142.494 61.976 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "7d98e985-7ac3-4836-a028-6ea07a808eb2")
+		(property "Reference" "R3"
+			(at 142.494 55.626 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "330ohm"
+			(at 142.494 58.166 90)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0402_1005Metric"
+			(at 142.494 63.754 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.494 61.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6833,7 +6956,7 @@
 			)
 		)
 		(property "Description" "Resistor"
-			(at 147.32 60.96 0)
+			(at 142.494 61.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7178,7 +7301,7 @@
 	)
 	(symbol
 		(lib_id "LED:WS2812B-2020")
-		(at 160.02 60.96 0)
+		(at 155.194 61.976 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7186,10 +7309,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "c1c08919-6ee9-46fc-839a-922fa18a50fa")
 		(property "Reference" "D2"
-			(at 173.99 54.5398 0)
+			(at 170.942 57.404 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7199,7 +7321,7 @@
 			)
 		)
 		(property "Value" "WS2812B-2020"
-			(at 173.99 57.0798 0)
+			(at 170.942 59.944 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7209,7 +7331,7 @@
 			)
 		)
 		(property "Footprint" "LED_SMD:LED_WS2812B-2020_PLCC4_2.0x2.0mm"
-			(at 161.29 68.58 0)
+			(at 156.464 69.596 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7221,7 +7343,7 @@
 			)
 		)
 		(property "Datasheet" "https://cdn-shop.adafruit.com/product-files/4684/4684_WS2812B-2020_V1.3_EN.pdf"
-			(at 162.56 70.485 0)
+			(at 157.734 71.501 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7233,7 +7355,7 @@
 			)
 		)
 		(property "Description" "RGB LED with integrated controller, 2.0 x 2.0 mm, 12 mA"
-			(at 160.02 60.96 0)
+			(at 155.194 61.976 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7266,7 +7388,7 @@
 	)
 	(symbol
 		(lib_id "power:+3V3")
-		(at 160.02 45.72 0)
+		(at 155.194 49.022 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7276,7 +7398,7 @@
 		(dnp no)
 		(uuid "d25703eb-a3a4-4ea8-b404-cf35f28ec622")
 		(property "Reference" "#PWR025"
-			(at 160.02 49.53 0)
+			(at 155.194 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7287,7 +7409,7 @@
 			)
 		)
 		(property "Value" "+3V3"
-			(at 156.718 45.72 0)
+			(at 151.892 49.022 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7297,7 +7419,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 45.72 0)
+			(at 155.194 49.022 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7308,7 +7430,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 45.72 0)
+			(at 155.194 49.022 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7319,7 +7441,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"+3V3\""
-			(at 160.02 45.72 0)
+			(at 155.194 49.022 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7343,7 +7465,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 160.02 69.85 0)
+		(at 166.116 52.832 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7353,7 +7475,7 @@
 		(dnp no)
 		(uuid "d6b57220-d393-43fb-bccc-d1856fb010fe")
 		(property "Reference" "#PWR024"
-			(at 160.02 76.2 0)
+			(at 166.116 59.182 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7364,7 +7486,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 157.48 70.104 0)
+			(at 163.576 53.086 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7374,7 +7496,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 160.02 69.85 0)
+			(at 166.116 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7385,7 +7507,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 69.85 0)
+			(at 166.116 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7396,7 +7518,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 160.02 69.85 0)
+			(at 166.116 52.832 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7827,7 +7949,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 160.02 49.53 0)
+		(at 159.004 51.816 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7835,32 +7957,29 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(fields_autoplaced yes)
 		(uuid "f0f39780-f0ec-452f-9620-6d6c386c7b0d")
 		(property "Reference" "C20"
-			(at 163.83 48.2599 0)
+			(at 163.576 47.498 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Value" "0.1uF"
-			(at 163.83 50.7999 0)
+			(at 163.576 50.038 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
 					(size 1.27 1.27)
 				)
-				(justify left)
 			)
 		)
 		(property "Footprint" "Capacitor_SMD:C_0402_1005Metric"
-			(at 160.9852 53.34 0)
+			(at 162.814 50.8508 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7871,7 +7990,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 160.02 49.53 0)
+			(at 159.004 51.816 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7882,7 +8001,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 160.02 49.53 0)
+			(at 159.004 51.816 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

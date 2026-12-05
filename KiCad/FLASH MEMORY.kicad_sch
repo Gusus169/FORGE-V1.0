@@ -1285,7 +1285,7 @@
 				)
 			)
 		)
-		(property "Value" "SW_Push"
+		(property "Value" "BOOSTEL"
 			(at 106.68 81.28 0)
 			(show_name no)
 			(do_not_autoplace no)
