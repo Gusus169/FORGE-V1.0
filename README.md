@@ -21,49 +21,29 @@
 - **16MB SPI flash** (W25Q128JVS)
 - Custom silkscreen artwork
 
-## PCB
 
-Designed in KiCad. 
 
-### Schematic
+## Schematic
 
 ![Schematic](assets/schematic.png.png)
 
-### PCB
+## PCB
 
-**Front Routing:**
-
-
-
-![PCB Front](assets/pcb_front.png.png)
-
-
-
-**Back Routing:**
+<div align="center">
+   
+|         **Top Copper Layer**           |
+|:--------------------------------------:|
+|![Top Layer](assets/pcb_front.png.png)  |
+|       **Bottom Copper Layer**          |
+|![Bottom Layer](assets/pcb_back.png.png)|
 
 
 
+|**Front Assembly:**|**Back Assembly:**|
+|-------------------|------------------|
+|![PCB Front](assets/assemblyfront)|![PCB Back](assets/assemblyback)|
 
-![PCB Back](assets/pcb_back.png.png)
-
-
-
-**Front Assembly:**
-
-
-
-![PCB Front](assets/assemblyfront)
-
-
-
-
-**Back Assembly:**
-
-
-
-![PCB Back](assets/assemblyback)
-
-
+</div>
 
 ### JLCPCB Order
 
