@@ -25,29 +25,41 @@
 
 ## Schematic
 
-![Schematic](assets/schematic.png.png)
+![Schematic](assets/Schematic_new.png)
 
 ## PCB
 
 <div align="center">
    
-|         **Top Copper Layer**           |
-|:--------------------------------------:|
-|![Top Layer](assets/pcb_front.png.png)  |
-|       **Bottom Copper Layer**          |
-|![Bottom Layer](assets/pcb_back.png.png)|
+|         **Top Copper Layer**            |
+|:--------------------------------------: |
+|![Top Layer](assets/top_copper_layer.png)|
+|       **Bottom Copper Layer**           |
+|![Bottom Layer](assets/bottom_copper_layer.png) |
 
 
 
 |**Front Assembly:**|**Back Assembly:**|
 |-------------------|------------------|
-|![PCB Front](assets/assemblyfront)|![PCB Back](assets/assemblyback)|
+|![PCB Front](assets/assemblyfront.png)|![PCB Back](assets/assemblyback.png)|
 
 </div>
 
-### JLCPCB Order
 
+|         **Top Copper Layer**            |
+|:--------------------------------------: |
+|![ForgeFront](assets/built_front.jpg)|
+|       **Bottom Copper Layer**           |
+|![ForgeBack](assets/built_back.jpg) |
+
+
+
+
+<!--
+### JLCPCB Order
 ![JLCPCB](assets/jlcpcb.png.png)
+-->
+
 
 ## Credits
 
