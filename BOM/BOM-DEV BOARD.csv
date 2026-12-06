@@ -1,27 +1,26 @@
-Comment,Designator,Footprint,LCSC,Quantity
-0.1uF,"C10,C11,C13,C17,C19,C2,C20,C21,C22,C23,C3,C5,C6,C7,C8,C9",C_0402_1005Metric,C60474,16
-10K,"R11,R6",R_0402_1005Metric,C2906861,2
-10uF,"C12,C18",C_0603_1608Metric,C70225,2
-12 MHz,Y1,Crystal_SMD_3225-4Pin_3.2x2.5mm,C9002,1
-1K,"R4,R5,R7",R_0402_1005Metric,C852624,3
-1uF,"C1,C14,C4",C_0402_1005Metric,C29266,3
-27ohm,"R1,R2",R_0402_1005Metric,C54920766,2
-27pF,"C15,C16",C_0402_1005Metric,C88883,2
-2K,R8,R_0402_1005Metric,C2906921,1
-330ohm,R3,R_0402_1005Metric,C71626,1
-5.1K,"R10,R9",R_0402_1005Metric,C852856,2
-BAT54C,D1,SOT-23,C2135,1
-Conn_01x03,J1,PinHeader_1x03_P2.54mm_Vertical,C49257,1
-Conn_01x20,"J2,J3",PinHeader_1x20_P2.54mm_Vertical,C50981,2
-DW01A,U5,SOT-23-6,C2927799,1
-FA8205A,U6,SOT-23-6,C2830320,1
-LED red,D3,LED_0603_1608Metric,C965799,1
-MCP1700x-120xxMB,U2,SOT-23,C39051,1
-MCP73831T-2ATI_OT,U4,SOT-23-5,C14879,1
-PUYA PY25Q128HA-SSH-IR,U3,SOIC-8_3.9x4.9mm_P1.27mm,C49242385,1
-RP2040,U1,QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm,C2040,1
-S2B-PH-SM4-TB,J5,JST_PH_B2B-PH-SM4-TB_1x02-1MP_P2.00mm_Vertical,C265003,1
-SW_Push,SW2,SW_SPST_B3U-1000P,C231329,1
-TYPE-C-31-M-12,J4,C165948_USB-C_SMD-TYPE-C-31-M-12_1,C165948,1
-WS2812B-2020,D2,C52917434_LED-SMD_4P-L2_2-W2_0-P1_00_WS2815C-2020-4P,C52917434,1
-SW_Push,BOOSTEL,SW_SPST_B3U-1000P,,1
+Comment,Designator,Footprint,LCSC,Quantity,
+0.1uF,"C10,C11,C13,C17,C19,C2,C20,C21,C22,C23,C3,C5,C6,C7,C8,C9",C_0402_1005Metric,C60474,16,https://www.lcsc.com/product-detail/C60474.html?s_z=n_q_C60474&globalKeyword=C60474
+10K,"R11,R6",R_0402_1005Metric,C2906861,2,https://www.lcsc.com/product-detail/C2906861.html?s_z=n_q_C2906861&globalKeyword=C2906861
+10uF,"C12,C18",C_0603_1608Metric,C70225,2,http://lcsc.com/product-detail/C70225.html?s_z=n_q_C70225&globalKeyword=C70225
+12 MHz,Y1,Crystal_SMD_3225-4Pin_3.2x2.5mm,C9002,1,https://www.lcsc.com/product-detail/C9002.html?s_z=n_q_C9002&globalKeyword=C9002
+1K,"R4,R5,R7",R_0402_1005Metric,C852624,3,https://www.lcsc.com/product-detail/C852624.html?s_z=n_q_C852624&globalKeyword=C852624
+1uF,"C1,C14,C4",C_0402_1005Metric,C29266,3,https://www.lcsc.com/product-detail/C29266.html?s_z=n_q_C29266&globalKeyword=C29266
+27ohm,"R1,R2",R_0402_1005Metric,C54920766,2,https://www.lcsc.com/product-detail/C54920766.html?s_z=n_q_C54920766&globalKeyword=C54920766
+27pF,"C15,C16",C_0402_1005Metric,C88883,2,https://www.lcsc.com/product-detail/C88883.html?s_z=n_q_C88883&globalKeyword=C88883
+2K,R8,R_0402_1005Metric,C2906921,1,https://www.lcsc.com/product-detail/C2906921.html?s_z=n_q_C2906921&globalKeyword=C2906921
+330ohm,R3,R_0402_1005Metric,C71626,1,https://www.lcsc.com/product-detail/C71626.html?s_z=n_q_C71626&globalKeyword=C71626
+5.1K,"R10,R9",R_0402_1005Metric,C852856,2,https://www.lcsc.com/product-detail/C852856.html?s_z=n_q_C852856&globalKeyword=C852856
+BAT54C,D1,SOT-23,C2135,1,https://www.lcsc.com/product-detail/C2135.html?s_z=n_q_C2135&globalKeyword=C2135
+Conn_01x03,J1,PinHeader_1x03_P2.54mm_Vertical,C49257,1,https://www.lcsc.com/product-detail/C49257.html?s_z=n_q_C49257&globalKeyword=C49257
+Conn_01x20,"J2,J3",PinHeader_1x20_P2.54mm_Vertical,C50981,2,https://www.lcsc.com/product-detail/C50981.html?s_z=n_q_C50981&globalKeyword=C50981
+DW01A,U5,SOT-23-6,C2927799,1,https://www.lcsc.com/product-detail/C2927799.html?s_z=n_q_C2927799&globalKeyword=C2927799
+FA8205A,U6,SOT-23-6,C2830320,1,https://www.lcsc.com/product-detail/C2830320.html?s_z=n_q_C2830320&globalKeyword=C2830320
+LED red,D3,LED_0603_1608Metric,C965799,1,https://www.lcsc.com/product-detail/C965799.html?s_z=n_q_C965799&globalKeyword=C965799
+MCP1700x-120xxMB,U2,SOT-23,C39051,1,https://www.lcsc.com/product-detail/C39051.html?s_z=n_q_C39051&globalKeyword=C39051
+MCP73831T-2ATI_OT,U4,SOT-23-5,C14879,1,https://www.lcsc.com/product-detail/C14879.html?s_z=n_q_C14879&globalKeyword=C14879
+PUYA PY25Q128HA-SSH-IR,U3,SOIC-8_3.9x4.9mm_P1.27mm,C49242385,1,https://www.lcsc.com/product-detail/C49242385.html?s_z=n_q_C49242385&globalKeyword=C49242385
+RP2040,U1,QFN-56-1EP_7x7mm_P0.4mm_EP3.2x3.2mm,C2040,1,https://www.lcsc.com/product-detail/C2040.html?s_z=n_q_C2040&globalKeyword=C2040
+S2B-PH-SM4-TB,J5,JST_PH_B2B-PH-SM4-TB_1x02-1MP_P2.00mm_Vertical,C265003,1,https://www.lcsc.com/product-detail/C265003.html?s_z=n_q_C265003&globalKeyword=C265003
+SW_Push,SW2,SW_SPST_B3U-1000P,C231329,2,https://www.lcsc.com/product-detail/C231329.html?s_z=n_q_C231329&globalKeyword=C231329
+TYPE-C-31-M-12,J4,C165948_USB-C_SMD-TYPE-C-31-M-12_1,C165948,1,https://www.lcsc.com/product-detail/C165948.html?s_z=n_q_C165948&globalKeyword=C165948
+WS2812B-2020,D2,C52917434_LED-SMD_4P-L2_2-W2_0-P1_00_WS2815C-2020-4P,C52917434,1,https://www.lcsc.com/product-detail/C52917434.html?s_z=n_q_C52917434&globalKeyword=C52917434
