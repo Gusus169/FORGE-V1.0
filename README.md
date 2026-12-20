@@ -4,11 +4,26 @@
 
 <div align="center">
    
-[Key Features](#key-features) • [PCB](#pcb) • [Credits](#credits) • [License](#license)
+[Key Features](#key-features) • [PCB](#PCBRouting) • [Credits](#credits) • [License](#license)
 
+<img width="900" height="700" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/Physical_forge_banner.jpg" />
+
+
+## **Animated Renders - Using Blender**
+
+<table>   
+  <tc>
+    <td>
 <img width="900" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/banner1.png.png" />
-
+        </td>
+     <td>
 <img width="900" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/banner2.png.png" />
+ </td>
+  </tc>
+  </table>
+
+
+
 
 </div>
 
@@ -26,35 +41,59 @@
 - Custom silkscreen artwork
 
 
+<div align="center">
 
-## Schematic
+## **Schematic**
 
 ![Schematic](assets/Schematic_new.png)
 
-## PCB
 
-<div align="center">
    
-|         **Top Copper Layer**            |
-|:--------------------------------------: |
-|<img width="900" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/top_copper_layer.png" />|
-|       **Bottom Copper Layer**           |
-|<img width="900" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/bottom_copper_layer.png" />|
+## **PCB Routing**
 
+<table>   
+  <tc>
+    <tc>
+   
+<img width="900" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/top_copper_layer.png" />
+ </tc>
+     <tc>
+<img width="900" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/bottom_copper_layer.png" />
+ </tc>
+  </tc>
+  </table>
 
+## **3D-Renders - Using KiCad**
+<table>   
+  <tr>
+    <td>
+<img width="800" height="650" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/assemblyfront.png"/>
+   </td>
+     <td>
+   <img width="800" height="650" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/assemblyback.png"/>
+   </td>
+  </tr>
+  </table>
 
-|**Front Assembly:**|**Back Assembly:**|
-|-------------------|------------------|
-|<img width="800" height="650" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/assemblyfront.png"/>|<img width="800" height="650" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/assemblyback.png"/>|
+  
+## **Assembly Pictures**
+<table> 
+   
+  <tr>
+    <td>
+     <img width="700" height="475" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/built_front.jpg" />
+       </td>
+    <td rowspan="2">
+       <img width="700" height="950" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/Cenematic%20forge.jpg" />
+     </td>
+  </tr>
+  <tr>
+    <td>
+     <img width="700" height="475" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/built_back.jpg" />
+       </td>
+  </tr>
+</table>
 
-
-
-
-|         **Physical Assembly**            |
-|:--------------------------------------: |
-|<img width="850" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/built_front.jpg" />|
-|       **Physical Assembly**           |
-|<img width="850" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/built_back.jpg" />|
 
 </div>
 
@@ -84,9 +123,10 @@ While building the physical project, I found two issues. One was really out of n
      
 |       **Capicitor Fix**                   |
 |:-----------------------------------------:|
-|<img width="750" height="750" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/Capicitor_fix.jpg"/>|
+|<img width="450" height="500" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/Capicitor_fix.jpg"/>|
 
 </div>
+
 
 - Both of these have been fixed in the source and production files of the repo
   
