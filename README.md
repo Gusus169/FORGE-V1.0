@@ -6,11 +6,11 @@
    
 [Key Features](#key-features) • [PCB](#pcb) • [Credits](#credits) • [License](#license)
 
+<img width="900" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/banner1.png.png" />
+
+<img width="900" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/banner2.png.png" />
+
 </div>
-
-![Forge Banner](assets/banner1.png.png)
-
-![Forge Banner](assets/banner2.png.png)
 
 
 ## Key Features
@@ -37,25 +37,26 @@
    
 |         **Top Copper Layer**            |
 |:--------------------------------------: |
-|![Top Layer](assets/top_copper_layer.png)|
+|<img width="900" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/top_copper_layer.png" />|
 |       **Bottom Copper Layer**           |
-|![Bottom Layer](assets/bottom_copper_layer.png) |
+|<img width="900" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/bottom_copper_layer.png" />|
 
 
 
 |**Front Assembly:**|**Back Assembly:**|
 |-------------------|------------------|
-|![PCB Front](assets/assemblyfront.png)|![PCB Back](assets/assemblyback.png)|
+|<img width="800" height="650" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/assemblyfront.png"/>|<img width="800" height="650" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/assemblyback.png"/>|
+
+
+
+
+|         **Physical Assembly**            |
+|:--------------------------------------: |
+|<img width="850" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/built_front.jpg" />|
+|       **Physical Assembly**           |
+|<img width="850" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/built_back.jpg" />|
 
 </div>
-
-
-|         **Top Copper Layer**            |
-|:--------------------------------------: |
-|![ForgeFront](assets/built_front.jpg)|
-|       **Bottom Copper Layer**           |
-|![ForgeBack](assets/built_back.jpg) |
-
 
 
 
@@ -73,7 +74,7 @@ While building the physical project, I found two issues. One was really out of n
    
 |**Temproary Fix:**|**Permanent Fix:**|
 |-------------------|------------------|
-|![PCB Front](assets/temporary_fix.jpg)|![PCB Back](assets/permanent_fix.jpg)|
+|<img width="800" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/temporary_fix.jpg" />|<img width="800" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/permanent_fix.jpg" />|
 
 </div>
 
@@ -83,7 +84,7 @@ While building the physical project, I found two issues. One was really out of n
      
 |       **Capicitor Fix**                   |
 |:-----------------------------------------:|
-|![Capicitor Fix](assets/Capicitor_fix.jpg) |
+|<img width="750" height="750" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/Capicitor_fix.jpg"/>|
 
 </div>
 
@@ -99,4 +100,4 @@ This project uses:
 
 ## License
 
-MIT
+Apache License 2.0
