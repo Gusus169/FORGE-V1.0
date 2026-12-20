@@ -1,12 +1,18 @@
-# Forge V1.0
 
-### A Raspberry Pi Pico-sized RP2040 development board with battery support and an RGB indicator
 
 <div align="center">
    
+# FORGE V1.0
+
+
+
+### A Raspberry Pi Pico-sized RP2040 development board with battery support and an RGB indicator
+
+
+   
 [Key Features](#key-features) • [PCB](#PCBRouting) • [Credits](#credits) • [License](#license)
 
-<img width="900" height="700" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/Physical_forge_banner.jpg" />
+<img width="900" height="700" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/Physical_forge_banner_2.jpg" />
 
 
 ## **Animated Renders - Using Blender**
@@ -27,8 +33,11 @@
 
 </div>
 
+<div align="center">
+   
+## **Key Features**
 
-## Key Features
+</div>
 
 - **RP2040** microcontroller, dual-core ARM Cortex-M0+
 - **Raspberry Pi Pico form factor** for compatibility
@@ -103,7 +112,7 @@
 ### JLCPCB Order
 ![JLCPCB](assets/jlcpcb.png.png)
 -->
-## Errors: Found & Fixed
+## **Errors: Found & Fixed**
 
 While building the physical project, I found two issues. One was really out of nowhere, and the other was just being amateur.
 
@@ -111,7 +120,7 @@ While building the physical project, I found two issues. One was really out of n
 
 <div align="center">
    
-|**Temproary Fix:**|**Permanent Fix:**|
+|**Temproary attachement to confirm the issue**|**Permanent Fix**|
 |-------------------|------------------|
 |<img width="800" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/temporary_fix.jpg" />|<img width="800" height="550" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/permanent_fix.jpg" />|
 
@@ -121,7 +130,7 @@ While building the physical project, I found two issues. One was really out of n
 
 <div align="center">
      
-|       **Capicitor Fix**                   |
+|       **Capicitor Makeshift Fix**         |
 |:-----------------------------------------:|
 |<img width="450" height="500" alt="image" src="https://github.com/Gusus169/FORGE-V1.0/blob/main/assets/Capicitor_fix.jpg"/>|
 
